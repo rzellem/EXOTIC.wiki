@@ -16,3 +16,10 @@ import sys
 `
 
 where you replace `BLAH` with the name of your missing package. If you've recently updated python or didn't exactly follow the install instructions with Anaconda, you will probably need to install these remaining packages. No worries. Just keep trying to run EXOTIC and installing packages if needed until you've got everything installed properly.
+
+## ModuleNotFoundError: No module named 'skimage
+## FOLLOWED BY
+##  *** Please install the `scikit-image` package (instead of `skimage`) ***
+    
+##    ----------------------------------------
+## ERROR: Command errored out with exit status 1: python setup.py egg_info Check the logs for full command output.
