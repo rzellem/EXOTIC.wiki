@@ -23,3 +23,5 @@ where you replace `BLAH` with the name of your missing package. If you've recent
     
 ##    ----------------------------------------
 ## ERROR: Command errored out with exit status 1: python setup.py egg_info Check the logs for full command output.
+
+you just need to manually install `scikit-image` instead of `skimage` using the install command listed in the previous FAQ above
