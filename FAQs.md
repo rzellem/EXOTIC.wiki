@@ -10,9 +10,9 @@ The second command has worked for most users.
 If you get the error above, it means that not all of the Python packages to run EXOTIC have been installed.
 
 The recommend installation method is to install within ipython itself. After launching ipython (by typing `ipython` at the command line), type in the following two lines:
-'
+`
 import sys 
 !{sys.executable} -m pip install BLAH
-'
+`
 
-where you replace 'BLAH' with the name of your missing package.
+where you replace `BLAH` with the name of your missing package.
