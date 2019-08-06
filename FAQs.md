@@ -15,4 +15,4 @@ import sys
 !{sys.executable} -m pip install BLAH
 `
 
-where you replace `BLAH` with the name of your missing package. If you've recently updated python or didn't exactly follow the install instructions with Anaconda, you will probably need to install these remaining packages. No worries.
+where you replace `BLAH` with the name of your missing package. If you've recently updated python or didn't exactly follow the install instructions with Anaconda, you will probably need to install these remaining packages. No worries. Just keep trying to run EXOTIC and installing packages if needed until you've got everything installed properly.
