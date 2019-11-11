@@ -1,11 +1,11 @@
-## URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c:833)>
+## `URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed (_ssl.c:833)>`
 
 If you get the error above, follow the instructions on this website:
 https://timonweb.com/tutorials/fixing-certificate_verify_failed-error-when-trying-requests_html-out-on-mac/
 
 The second command has worked for most users.
 
-## ModuleNotFoundError: No module named BLAH
+## `ModuleNotFoundError: No module named BLAH`
 
 If you get the error above, it means that not all of the Python packages to run EXOTIC have been installed.
 
@@ -21,7 +21,7 @@ where you replace `BLAH` with the name of your missing package. If you've recent
 
 you just need to manually install `scikit-image` instead of `skimage` using the install command listed in the previous FAQ above
 
-## error that begins with WARNING: failed to download http://maia.usno.navy.mil/ser7/finals2000A.all....`
+## error that begins with `WARNING: failed to download http://maia.usno.navy.mil/ser7/finals2000A.all....`
 
 This is an error due to the USNO website being down for maintenance for the next 6 months. In order to get around this error, you simply need to update astropy. The recommended method is to open `ipython` in your terminal and then type:
 `
