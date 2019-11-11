@@ -25,3 +25,11 @@ where you replace `BLAH` with the name of your missing package. If you've recent
 ## ERROR: Command errored out with exit status 1: python setup.py egg_info Check the logs for full command output.
 
 you just need to manually install `scikit-image` instead of `skimage` using the install command listed in the previous FAQ above
+
+## error that begins with "WARNING: failed to download http://maia.usno.navy.mil/ser7/finals2000A.all...."
+
+This is an error due to the USNO website being down for maintenance for the next 6 months. In order to get around this error, you simply need to update astropy. The recommended method is to open `ipython` in your terminal and then type:
+`
+import sys
+!{sys.executable} -m pip instal astropy --upgrade
+`
