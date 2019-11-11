@@ -17,13 +17,11 @@ import sys
 
 where you replace `BLAH` with the name of your missing package. If you've recently updated python or didn't exactly follow the install instructions with Anaconda, you will probably need to install these remaining packages. No worries. Just keep trying to run EXOTIC and installing packages if needed until you've got everything installed properly.
 
-## ModuleNotFoundError: No module named 'skimage
-### FOLLOWED BY
-##  *** Please install the `scikit-image` package (instead of `skimage`) ***
+## `ModuleNotFoundError: No module named 'skimage'`
 
 you just need to manually install `scikit-image` instead of `skimage` using the install command listed in the previous FAQ above
 
-## error that begins with "WARNING: failed to download http://maia.usno.navy.mil/ser7/finals2000A.all...."
+## error that begins with WARNING: failed to download http://maia.usno.navy.mil/ser7/finals2000A.all....`
 
 This is an error due to the USNO website being down for maintenance for the next 6 months. In order to get around this error, you simply need to update astropy. The recommended method is to open `ipython` in your terminal and then type:
 `
