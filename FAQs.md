@@ -11,7 +11,8 @@ If you get the error above, it means that not all of the Python packages to run 
 
 The recommend installation method is to install within ipython itself. After launching ipython (by typing `ipython` at the command line), type in the following two lines:
 
-```import sys
+```
+import sys
 !{sys.executable} -m pip install BLAH
 ```
 
@@ -28,7 +29,6 @@ you just need to manually install `scikit-image` instead of `skimage` using the 
 This is an error due to the USNO website being down for maintenance for the next 6 months. In order to get around this error, you simply need to update astropy. The recommended method is to open `ipython` in your terminal and then type:
 ```
 import sys
-
 !{sys.executable} -m pip instal astropy --upgrade
 ```
 
