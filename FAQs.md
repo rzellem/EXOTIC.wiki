@@ -26,11 +26,11 @@ you just need to manually install `scikit-image` instead of `skimage` using the 
 ## error that begins with `WARNING: failed to download http://maia.usno.navy.mil/ser7/finals2000A.all....`
 
 This is an error due to the USNO website being down for maintenance for the next 6 months. In order to get around this error, you simply need to update astropy. The recommended method is to open `ipython` in your terminal and then type:
-`
+```
 import sys
 
 !{sys.executable} -m pip instal astropy --upgrade
-`
+```
 
 ## Traceback error after "No BJDs in Image Headers. Converting all JDs to BJD_TDBs."
 
