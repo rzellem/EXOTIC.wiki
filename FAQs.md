@@ -11,9 +11,9 @@ If you get the error above, it means that not all of the Python packages to run 
 
 The recommend installation method is to install within ipython itself. After launching ipython (by typing `ipython` at the command line), type in the following two lines:
 
-`import sys`
-
-`!{sys.executable} -m pip install BLAH`
+```import sys
+!{sys.executable} -m pip install BLAH
+```
 
 
 
