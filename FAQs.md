@@ -12,8 +12,7 @@ If you get the error above, it means that not all of the Python packages to run 
 The recommend installation method is to install within ipython itself. After launching ipython (by typing `ipython` at the command line), type in the following two lines:
 
 ```import sys
-!{sys.executable} -m pip install BLAH
-```
+!{sys.executable} -m pip install BLAH```
 
 
 where you replace `BLAH` with the name of your missing package. If you've recently updated python or didn't exactly follow the install instructions with Anaconda, you will probably need to install these remaining packages. No worries. Just keep trying to run EXOTIC and installing packages if needed until you've got everything installed properly.
