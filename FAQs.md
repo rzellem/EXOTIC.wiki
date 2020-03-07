@@ -35,12 +35,12 @@ import sys
 ## Traceback error after "No BJDs in Image Headers. Converting all JDs to BJD_TDBs."
 
 This error occurs due to the converting to BJDs. In order to fix it, you'll need to update a few Python packages. To do so, open ipython like normal. Then type:
-`
+```
 import sys
 !{sys.executable} -m pip install astropy --upgrade
 !{sys.executable} -m pip install photutils --upgrade
 !{sys.executable} -m pip install astroquery --upgrade
 !{sys.executable} -m pip install barycorrpy --upgrade
-`
+```
 
 Then exit and restart ipython again. EXOTIC should now work.
