@@ -1,0 +1,1 @@
+For answers to common questions, please click on the FAQ link on the right hand side of this window.
